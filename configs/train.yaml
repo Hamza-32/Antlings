@@ -1,0 +1,20 @@
+data: D:\Antlings\configs\dataset.yaml
+model: yolov8n.pt
+epochs: 50
+imgsz: 640
+batch: 16
+project: D:\Antlings\runs\train
+name: human_car_yolo
+patience: 15
+workers: 4
+seed: 42
+augmentations:
+  hsv_h: 0.015
+  hsv_s: 0.70
+  hsv_v: 0.40
+  degrees: 5.0
+  translate: 0.10
+  scale: 0.50
+  fliplr: 0.50
+  mosaic: 1.0
+  mixup: 0.05

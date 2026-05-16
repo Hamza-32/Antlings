@@ -1,0 +1,7 @@
+path: D:\Antlings\data\visdrone_human_car
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: human
+  1: car
